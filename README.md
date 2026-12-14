@@ -114,19 +114,19 @@ This project is open-source and intended for cybersecurity education and awarene
 ## 📸 Project Screenshots
 
 ### 1. PhishShield AI Dashboard
-![Dashboard](screenshots/phishshield-dashboard.png)
+![Dashboard](phishshield-dashboard.png.png)
 
 ### 2. High-Risk Phishing Email Analysis
-![Phishing Analysis](screenshots/phishing-email-high-risk-analysis.png)
+![Phishing Analysis](phishing-email-high-risk-analysis.png.png)
 
 ### 3. Legitimate Email Detection
-![Legitimate Email](screenshots/legitimate-email-safe-analysis.png)
+![Legitimate Email](legitimate-email-safe-analysis.png.png)
 
 ### 4. Dual-Engine Detection Architecture
-![Architecture](screenshots/dual-engine-detection-architecture.png)
+![Architecture](dual-engine-detection-architecture.png.png)
 
 ### 5. Machine Learning Performance & Analytics
-![Model Performance](screenshots/model-performance-analytics.png)
+![Model Performance](model-performance-analytics.png.png)
 
 ### 6. Predictive Keyword Analysis
-![Keyword Analysis](screenshots/predictive-keyword-analysis.png)
+![Keyword Analysis](predictive-keyword-analysis.png.png)
