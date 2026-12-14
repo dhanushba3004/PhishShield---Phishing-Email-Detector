@@ -110,3 +110,23 @@ The application will open in your default browser at `http://localhost:8501`.
 
 ## 📄 License
 This project is open-source and intended for cybersecurity education and awareness.
+
+## 📸 Project Screenshots
+
+### 1. PhishShield AI Dashboard
+![Dashboard](screenshots/phishshield-dashboard.png)
+
+### 2. High-Risk Phishing Email Analysis
+![Phishing Analysis](screenshots/phishing-email-high-risk-analysis.png)
+
+### 3. Legitimate Email Detection
+![Legitimate Email](screenshots/legitimate-email-safe-analysis.png)
+
+### 4. Dual-Engine Detection Architecture
+![Architecture](screenshots/dual-engine-detection-architecture.png)
+
+### 5. Machine Learning Performance & Analytics
+![Model Performance](screenshots/model-performance-analytics.png)
+
+### 6. Predictive Keyword Analysis
+![Keyword Analysis](screenshots/predictive-keyword-analysis.png)
